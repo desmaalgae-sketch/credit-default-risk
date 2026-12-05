@@ -1,0 +1,22 @@
+# Raw/processed data are large and licensed by Kaggle -> never commit
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*.joblib
+*.db
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+kaggle.json
+
+# Generated outputs that contain row-level data derived from the Kaggle file.
+# Size is NOT the reason (fact table ~5 MB on the full data, well under 50 MB): Kaggle competition
+# data may not be redistributed, so row-level exports and the .pbix (which embeds them) stay local.
+# Aggregated reports/*.csv and figures ARE committed.
+dashboard/powerbi_data/*.csv
+*.pbix
+
+# Personal interview notes: kept locally, not part of the public project
+reports/CV_INTERVIEW.md
